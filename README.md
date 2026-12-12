@@ -19,7 +19,7 @@ I build full-stack applications and AI-powered tools, from React/TypeScript fron
 - 🧠 Building RAG and agent-based applications on structured data
 - 🤖 AI-assisted developer tooling (code review, LLM middleware)
 - 🎓 M.Sc. in Computer and Systems Engineering (AI and machine learning focus)
-- 💼 **Open to full-time roles** in AI / LLM engineering and full-stack development
+- 💼 **Open to internships, working student, and full-time roles** in AI / LLM engineering and full-stack development
 
 ## 🚀 Featured projects
 
@@ -27,7 +27,7 @@ I build full-stack applications and AI-powered tools, from React/TypeScript fron
 
 **[Inside Me](https://github.com/apooja21/Inside-Me)**: A mobile-first web app that helps teenagers understand their emotions and spot cognitive biases, featuring a slashing-game mechanic.
 
-**OwnNotes** ([link](https://github.com/apooja21/YOUR-REPO)): *(in development)*
+**My Notepedia**: *(in development)* A note-taking web app. Create unlimited notebooks, add pages, and mix typed text with freehand drawing, all saved to the cloud so your notes follow you across devices.
 
 **DevPilot AI** *(in development)*: An agentic code review platform with structured findings and repository-aware context. Planned stack: Python, FastAPI, React, TypeScript, OpenAI API, PostgreSQL.
 
