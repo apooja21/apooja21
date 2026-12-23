@@ -27,7 +27,7 @@ I build full-stack applications and AI-powered tools, from React/TypeScript fron
 
 **[Inside Me](https://github.com/apooja21/Inside-Me)**: A mobile-first web app that helps teenagers understand their emotions and spot cognitive biases, featuring a slashing-game mechanic.
 
-**My Notepedia**: *(in development)* A note-taking web app. Create unlimited notebooks, add pages, and mix typed text with freehand drawing, all saved to the cloud so your notes follow you across devices.
+**[My Notepedia](https://github.com/apooja21/MyNotepedia.git)**: *(in development)* A note-taking web app. Create unlimited notebooks, add pages, and mix typed text with freehand drawing, all saved to the cloud so your notes follow you across devices.
 
 **DevPilot AI** *(in development)*: An agentic code review platform with structured findings and repository-aware context. Planned stack: Python, FastAPI, React, TypeScript, OpenAI API, PostgreSQL.
 
